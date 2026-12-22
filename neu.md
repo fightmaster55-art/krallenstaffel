@@ -1,1 +1,1 @@
-Steuerung mit zwei Sticks und Xbox-Controller, Grafikstufe Ultra mit Spiegelungen im Wasser, neue weibliche Warnstimmen.
+Flugzeugträger mit Katapultstart und Fangseillandung (zwei neue Einsätze). Häuser, Masten, Brücken, Windräder und Bäume sind jetzt fest, auch für Bomben und Geschosse.
