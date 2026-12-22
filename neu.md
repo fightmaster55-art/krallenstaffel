@@ -1,1 +1,1 @@
-Flugzeugträger mit Katapultstart und Fangseillandung (zwei neue Einsätze). Häuser, Masten, Brücken, Windräder und Bäume sind jetzt fest, auch für Bomben und Geschosse.
+Vier Hubschrauber (Apache, Tiger, Mi-24, Black Hawk), eine Schlucht-Karte mit Radar und Raketen und drei neue Einsätze: Durch die Schlucht, Hubschrauberangriff, Truppen an die Front.
