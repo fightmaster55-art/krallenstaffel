@@ -1,1 +1,1 @@
-Vier Hubschrauber (Apache, Tiger, Mi-24, Black Hawk), eine Schlucht-Karte mit Radar und Raketen und drei neue Einsätze: Durch die Schlucht, Hubschrauberangriff, Truppen an die Front.
+Echtes Schadensmodell: Flügel reißen dort ab, wo sie hängen bleiben oder getroffen werden, dazu Leitwerke, Triebwerksausfälle und Spritlecks. Neues Zeitrennen durch die Schlucht gegen die eigene Bestzeit als Geisterflugzeug. Zwei Flügelmänner hören auf vier Befehle.
