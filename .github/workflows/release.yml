@@ -1,0 +1,23 @@
+# Legt für jede neue Version ein Release mit der APK an (Quelle für Obtainium).
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [version.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          v="v$(tr -d '[:space:]' < version.txt)"
+          if gh release view "$v" >/dev/null 2>&1; then echo "$v gibt es schon"; exit 0; fi
+          cp Krallenstaffel.apk "Krallenstaffel-$v.apk"
+          gh release create "$v" "Krallenstaffel-$v.apk" --target "$GITHUB_SHA" --title "Krallenstaffel $v" --notes-file neu.md
