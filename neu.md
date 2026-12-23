@@ -1,7 +1,7 @@
-**Die Stadtkarte: Miauhattan**
+**Die Kunstflugstaffel**
 
-- Neue Karte: eine Millionenstadt auf einer Insel zwischen zwei Flüssen, mit Straßenschluchten, Verkehr, Hängebrücken, Stadion, Riesenrad, Fernsehturm und Freiheitskatze. Vier Flugplätze, alle Wetterlagen, nachts mit beleuchteten Fenstern.
-- Hochhäuser sind feste Hindernisse und werfen Schatten über die ganze Stadt.
-- Neuer Einsatz „Straßenrennen“: den Boulevard hinauf durchs Krallentor, dann unter den Hängebrücken durch, gegen die Uhr und den eigenen Geist.
-- Rettungseinsatz in der Stadt: Katzen mit der Seilwinde von brennenden Hochhäusern holen.
-- Die einfache Steuerung weicht Hochhäusern von selbst aus.
+- Neuer Einsatz „Kunstflugstaffel“: Flugtag am Flughafen. Du fliegst mit vier Katzen in enger Formation durch Looping, Rolle und den großen Stern, jeder mit eigener Rauchfarbe.
+- Danach deine eigene Kür: Looping, Rolle, Rückenflug, Messerflug, tiefer Vorbeiflug und mehr. Das Spiel erkennt die Figuren. In der einfachen Steuerung gibt es dafür Knöpfe.
+- Zum Schluss malen zwei Katzen ein Herz in den Himmel, und du fliegst mitten hindurch.
+- Volle Tribünen mit jubelnden Katzen, Fahnen und Katzenballons. Drei Punktrichter vergeben Noten.
+- Geht auf allen Karten und mit allen Jägern und Erdkampfflugzeugen.
