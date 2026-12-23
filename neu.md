@@ -1,5 +1,7 @@
-Der Hangar ist da:
+Der erste Endgegner ist da: das Mutterschiff "Nachtkater".
 
-- Flugzeug lackieren: unter Flugzeug auf "lackieren" tippen. Alle fertigen Anstriche sind jetzt wählbar, dazu zehn eigene Muster (Tigerstreifen, Leopard, Flammen, Pfoten, Digital und mehr) in drei freien Farben.
-- Katze ausrüsten: unter Katze auf "ausrüsten" tippen. Sieben Hüte, fünf Brillen, neun Helmmuster, freie Helmfarben und Schal.
-- "Überrasch mich" würfelt eine Kombination. Alles bleibt gespeichert.
+- Neuer Einsatz "Das Mutterschiff": eine fliegende Festung mit 524 Metern Spannweite, für alle Jäger und Angriffsflugzeuge.
+- Drei Abschnitte: erst die Türme ausschalten, dann die Triebwerke, dann den Reaktorkern im Hangar.
+- Der Hangar ist ein echter Tunnel. Du kannst von hinten hineinschießen oder mitten durchfliegen.
+- Das Schiff wehrt sich mit Flak, Raketen, eigenen Jägern und einer Strahlkanone, der man ausweichen muss.
+- Am Ende bricht es auseinander und stürzt ab.
