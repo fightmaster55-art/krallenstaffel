@@ -1,8 +1,8 @@
-Vier neue Jets, damit sind es 20 Maschinen:
+Zwei neue Maschinen und vier neue Einsätze ohne Luftkampf im Mittelpunkt:
 
-- F-22 Raptor: Schubvektordüsen, acht Raketen im Rumpf. Zum Schießen gehen die Klappen auf.
-- F-35A Lightning II: Raketen und Lenkbomben im Rumpf, gut für Luft und Boden.
-- MiG-29 Fulcrum: klein, kräftig, sehr wendig.
-- Tornado: Schwenkflügel-Jagdbomber mit zwei Katzen an Bord.
-
-F-22 und F-35 sind getarnt: Raketenstellungen und Gegner entdecken sie später, solange Klappen und Fahrwerk zu sind. In Luftschlacht, Bodenangriff und Überleben wechseln Gegner und Verbündete jetzt von Runde zu Runde.
+- S-64 Sky Crane: Kranhubschrauber mit Seil und Löschtank.
+- An-225: das größte Frachtflugzeug der Welt, sechs Triebwerke, die Nase klappt zum Beladen hoch.
+- Fliegender Kran: Container, Brückenteil und eine goldene Katze am Seil heben und genau absetzen. Die Last pendelt.
+- Schwertransport: Fahrzeuge einladen, starten, Abfangjägern entkommen, landen, ausladen. Geht mit An-225 und C-130.
+- Rettungseinsatz: Schiffbrüchige und gestrandete Katzen mit der Seilwinde bergen.
+- Löschflug: im See Wasser saugen und den brennenden Bergwald löschen.
