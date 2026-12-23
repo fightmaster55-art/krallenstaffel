@@ -1,8 +1,5 @@
-Zwei neue Maschinen und vier neue Einsätze ohne Luftkampf im Mittelpunkt:
+Der Hangar ist da:
 
-- S-64 Sky Crane: Kranhubschrauber mit Seil und Löschtank.
-- An-225: das größte Frachtflugzeug der Welt, sechs Triebwerke, die Nase klappt zum Beladen hoch.
-- Fliegender Kran: Container, Brückenteil und eine goldene Katze am Seil heben und genau absetzen. Die Last pendelt.
-- Schwertransport: Fahrzeuge einladen, starten, Abfangjägern entkommen, landen, ausladen. Geht mit An-225 und C-130.
-- Rettungseinsatz: Schiffbrüchige und gestrandete Katzen mit der Seilwinde bergen.
-- Löschflug: im See Wasser saugen und den brennenden Bergwald löschen.
+- Flugzeug lackieren: unter Flugzeug auf "lackieren" tippen. Alle fertigen Anstriche sind jetzt wählbar, dazu zehn eigene Muster (Tigerstreifen, Leopard, Flammen, Pfoten, Digital und mehr) in drei freien Farben.
+- Katze ausrüsten: unter Katze auf "ausrüsten" tippen. Sieben Hüte, fünf Brillen, neun Helmmuster, freie Helmfarben und Schal.
+- "Überrasch mich" würfelt eine Kombination. Alles bleibt gespeichert.
