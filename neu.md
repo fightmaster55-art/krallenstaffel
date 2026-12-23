@@ -1,7 +1,11 @@
-**Die Kunstflugstaffel**
+**Sieben neue Maschinen**
 
-- Neuer Einsatz „Kunstflugstaffel“: Flugtag am Flughafen. Du fliegst mit vier Katzen in enger Formation durch Looping, Rolle und den großen Stern, jeder mit eigener Rauchfarbe.
-- Danach deine eigene Kür: Looping, Rolle, Rückenflug, Messerflug, tiefer Vorbeiflug und mehr. Das Spiel erkennt die Figuren. In der einfachen Steuerung gibt es dafür Knöpfe.
-- Zum Schluss malen zwei Katzen ein Herz in den Himmel, und du fliegst mitten hindurch.
-- Volle Tribünen mit jubelnden Katzen, Fahnen und Katzenballons. Drei Punktrichter vergeben Noten.
-- Geht auf allen Karten und mit allen Jägern und Erdkampfflugzeugen.
+- F/A-18 Hornet: Trägerjäger mit Sidewinder, AMRAAM und HARM.
+- F-4 Phantom: schwer, schnell und mit Haifischmaul, dazu Bomben.
+- MiG-21: klein, leicht und sehr schnell.
+- Rafale: wendiger Deltaflügler mit MICA, Meteor und Lenkbomben.
+- Bell UH-1 Huey: landet auf Kufen, setzt Truppen ab und fliegt Rettung.
+- Kamow Ka-52: zwei Rotoren übereinander. Er fliegt auch weiter, wenn das Heck weg ist.
+- CH-47 Chinook: zwei Rotoren hintereinander, für Kran, Truppen und Löschflug.
+- Jede Maschine hat ein eigenes Cockpit und drei Anstriche.
+- Gegnerische Hubschrauber mit starrer Kanone zielen im Luftkampf jetzt besser.
