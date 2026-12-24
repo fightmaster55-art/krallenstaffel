@@ -1,7 +1,7 @@
-**Corsair, Stuka und Harrier**
+**Wiederholung mit Filmkameras**
 
-- F4U Corsair: Trägerjäger mit Knickflügeln, Raketen und Bomben. Er startet und landet auch auf dem Flugzeugträger.
-- Ju 87 Stuka: stürzt steil auf das Ziel, mit Sturzflugbremsen, 500-kg-Bombe, Heckschütze und heulender Sirene.
-- AV-8B Harrier: Mit dem Knopf „Düsen“ bremst er ab, schwebt und landet senkrecht, auch auf dem fahrenden Flugzeugträger. Noch einmal drücken, und er fliegt wieder los.
-- Jede Maschine hat ein eigenes Cockpit und drei Anstriche.
-- Hubschrauber bleiben beim Schweben über dem Träger jetzt auch über dem Deck stehen.
+- Neuer Knopf „Wiederholung“ in der Pause und nach jedem Einsatz. Das Spiel zeigt die Höhepunkte als kurzen Film, Abschüsse in Zeitlupe.
+- Die Regie schneidet selbst: Vorbeiflug, Verfolger, Flügelkamera, Blick von vorn, Kamera am Boden, Kamera hinter der eigenen Rakete, Blick aufs getroffene Ziel und auf die Landebahn.
+- Du kannst auch selbst Regie führen: Kamera wechseln, mit dem Finger drehen, mit zwei Fingern heranholen, spulen, Tempo ändern und zwischen Höhepunkten und dem ganzen Flug umschalten.
+- Aufgezeichnet werden die letzten zweieinhalb Minuten, bei niedriger Grafik gut anderthalb.
+- Danach fliegst du genau dort weiter, wo du angehalten hast.
