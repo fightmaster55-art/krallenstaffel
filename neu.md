@@ -1,11 +1,7 @@
-**Sieben neue Maschinen**
+**Corsair, Stuka und Harrier**
 
-- F/A-18 Hornet: Trägerjäger mit Sidewinder, AMRAAM und HARM.
-- F-4 Phantom: schwer, schnell und mit Haifischmaul, dazu Bomben.
-- MiG-21: klein, leicht und sehr schnell.
-- Rafale: wendiger Deltaflügler mit MICA, Meteor und Lenkbomben.
-- Bell UH-1 Huey: landet auf Kufen, setzt Truppen ab und fliegt Rettung.
-- Kamow Ka-52: zwei Rotoren übereinander. Er fliegt auch weiter, wenn das Heck weg ist.
-- CH-47 Chinook: zwei Rotoren hintereinander, für Kran, Truppen und Löschflug.
+- F4U Corsair: Trägerjäger mit Knickflügeln, Raketen und Bomben. Er startet und landet auch auf dem Flugzeugträger.
+- Ju 87 Stuka: stürzt steil auf das Ziel, mit Sturzflugbremsen, 500-kg-Bombe, Heckschütze und heulender Sirene.
+- AV-8B Harrier: Mit dem Knopf „Düsen“ bremst er ab, schwebt und landet senkrecht, auch auf dem fahrenden Flugzeugträger. Noch einmal drücken, und er fliegt wieder los.
 - Jede Maschine hat ein eigenes Cockpit und drei Anstriche.
-- Gegnerische Hubschrauber mit starrer Kanone zielen im Luftkampf jetzt besser.
+- Hubschrauber bleiben beim Schweben über dem Träger jetzt auch über dem Deck stehen.
