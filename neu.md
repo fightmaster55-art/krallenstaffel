@@ -1,4 +1,4 @@
-**Version 3.3: Flugzeuge näher am Original**
+**Version 3.3.1: Flugzeuge näher am Original**
 
 - Blech an allen Maschinen: eingelassene Fugen, Nieten und leicht unterschiedliche Bleche
 - F-22, F-35 und SR-71 mit scharfen Kanten am Rumpf
